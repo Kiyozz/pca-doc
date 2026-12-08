@@ -45,6 +45,10 @@ Anonymization is detailed in [Anonymization](../advanced-features/anonymization)
 | `theme` | System, light or dark | System |
 | `language` | English or French | Follows your system |
 | `log level` | `error`, `warn`, `info` or `debug` | `info` |
+| `script editor` | Where a click on a compiler error opens the script: the default application, Visual Studio Code, or a custom command | Default application |
+| `editor command` | The command of a custom editor, with `{file}`, `{line}` and `{column}`. Shown for a custom command only | _empty_ |
+
+Examples of commands are in [Compilation logs](../basic-features/compilation-logs#open-an-error-in-your-editor).
 
 Set the log level to `debug` before reproducing a bug, see [Support](../support).
 
