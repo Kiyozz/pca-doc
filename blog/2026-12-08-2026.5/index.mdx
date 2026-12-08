@@ -1,0 +1,24 @@
+---
+slug: 2026.5
+title: 2026.5
+authors: [wk]
+tags: [changelog]
+---
+
+# 2026.5
+
+_Application version 5.10.0._
+
+A watch mode, an output folder per group, and compiler errors that open in your editor.
+
+{/* truncate */}
+
+## New
+
+- **Watch mode.** Turn it on from the Compilation page, and a script of the list is compiled again each time you save it. Its result shows up in the compilation logs. [More details](/docs/getting-started/compilation#watch-mode).
+- **An output folder per group.** Each group can have its own output folder: the scripts loaded from it are compiled there, so the scripts of each mod land in the mod's own folder. Leave it empty to keep the output folder of the settings. [More details](/docs/basic-features/groups#output-folder).
+- **Clickable compiler errors.** In the compilation logs, an error like `MyQuest.psc(42,8): ...` opens the script in your editor at that line and column. Pick the editor in the settings: the default application of `.psc` files, Visual Studio Code, or a command of your own for Notepad++, Sublime Text and others. [More details](/docs/basic-features/compilation-logs#open-an-error-in-your-editor).
+
+## Fixes
+
+- **Usage data is no longer lost when the server is busy.** When the telemetry server asks the app to slow down, events wait the requested time and are sent again.

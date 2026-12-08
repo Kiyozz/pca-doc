@@ -58,7 +58,7 @@ const config = {
           lastVersion: "current",
           versions: {
             current: {
-              label: "2026.4",
+              label: "2026.5",
               path: "",
             },
             2022.1: {

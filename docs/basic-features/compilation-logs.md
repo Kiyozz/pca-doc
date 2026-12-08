@@ -27,10 +27,33 @@ Without opening anything, its colour reports the outcome of the last run:
 ## What an entry holds
 
 - The script, with a **Success** or **Failure** badge — the result of *this* run.
-- The **compiler output**, verbatim, line by line. This is where the actual error message is.
+- The **compiler output**, verbatim, line by line. This is where the actual error message is. The location of each error is a link, see below.
 - A button to **open the folder the `.pex` was written to**, [namespaces](../advanced-features/namespaces) included. Greyed out when nothing was produced.
 - A button to **copy** the entry — the script, its path and the whole output — ready to paste into a bug report.
 - A button to **delete** that entry, when you want the failures alone in front of you.
+
+## Open an error in your editor
+
+The compiler reports an error as `MyQuest.psc(42,8): variable foo is undefined`. In the logs, the `MyQuest.psc(42,8)` part is a **link**: click it, and the script opens in your editor, at line 42, column 8.
+
+Pick the editor in the settings, under **Preferences > Script editor**:
+
+| Choice | What a click does |
+| --- | --- |
+| **Default application** | Opens the `.psc` with the application Windows associates with it. It does not jump to the line. |
+| **Visual Studio Code** | Opens the script in VS Code, at the line and column of the error. |
+| **Custom command** | Runs the command line of your choice. `{file}`, `{line}` and `{column}` are replaced with the script, its line and its column. |
+
+Some custom commands:
+
+| Editor | Command |
+| --- | --- |
+| Notepad++ | `"C:\Program Files\Notepad++\notepad++.exe" -n{line} -c{column} "{file}"` |
+| Sublime Text | `subl "{file}:{line}:{column}"` |
+
+Without `{file}`, the script is added at the end of the command. Keep the double quotes around paths that contain spaces.
+
+When the script cannot be opened, a message tells you to check the editor chosen in the settings.
 
 ## Finding the failure
 

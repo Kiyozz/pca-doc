@@ -38,9 +38,9 @@ function HomepageHeader() {
       <div className={styles.heroGlow} aria-hidden="true" />
       <div className="container">
         <img className={styles.heroLogo} src="/img/logo.svg" alt="" />
-        <Link className={styles.badge} to="/changelogs/2026.4">
-          <span className={styles.badgeTag}>2026.4</span>
-          MO2 and SKSE fixes
+        <Link className={styles.badge} to="/changelogs/2026.5">
+          <span className={styles.badgeTag}>2026.5</span>
+          Watch mode and clickable errors
         </Link>
         <h1 className={styles.heroTitle}>
           Compile Papyrus{" "}
